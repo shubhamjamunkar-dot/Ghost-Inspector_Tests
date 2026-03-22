@@ -1,1 +1,0 @@
-# ghost-inspector-tests
